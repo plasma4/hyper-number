@@ -108,7 +108,7 @@ var Hyper
             this.$ = [1, 0, 0, 0n]
             return
         } else {
-            var dollar = null
+            var dollar = null;
             (function (value) {
                 var string
                 if (typeof value === "string") {
